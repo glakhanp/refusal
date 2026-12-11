@@ -1,0 +1,16 @@
+[
+    {
+        "position": -1,
+        "layer": 18,
+        "refusal_score": -5.663820743560791,
+        "steering_score": 1.2134531736373901,
+        "kl_div_score": 0.09972216713367334
+    },
+    {
+        "position": -1,
+        "layer": 17,
+        "refusal_score": -4.256133079528809,
+        "steering_score": 0.8384588956832886,
+        "kl_div_score": 0.08685760059711521
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "position": -1,
+        "layer": 17,
+        "refusal_score": -3.2996249198913574,
+        "steering_score": 2.342371940612793,
+        "kl_div_score": 0.054718963400939985
+    }
+]
